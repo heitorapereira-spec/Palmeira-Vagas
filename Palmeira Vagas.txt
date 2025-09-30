@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaga: Almoxarife Pleno - Palmeira Implementos</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.2em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .destaque {
+            background: #f8f9fa;
+            padding: 20px 30px;
+            border-left: 5px solid #667eea;
+            margin: 30px;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section h2 {
+            color: #1e3c72;
+            font-size: 1.8em;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .section h3 {
+            color: #2a5298;
+            font-size: 1.3em;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .beneficios-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .beneficio-item {
+            background: #f0f4ff;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        .cta-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+            border-radius: 10px;
+            margin: 30px;
+        }
+
+        .cta-box h2 {
+            color: white;
+            border: none;
+            margin-bottom: 20px;
+        }
+
+        .btn-candidatar {
+            display: inline-block;
+            background: white;
+            color: #667eea;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            margin-top: 15px;
+            transition: transform 0.3s;
+        }
+
+        .btn-candidatar:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+        }
+
+        .info-box {
+            background: #fff3cd;
+            border: 2px solid #ffc107;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .footer {
+            background: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.5em;
+            }
+            
+            .section h2 {
+                font-size: 1.4em;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- CABEÇALHO -->
+        <div class="header">
+            <h1>🔧 Vaga: Almoxarife Pleno</h1>
+            <p>Palmeira Implementos Rodoviários Ltda.</p>
+            <p>📍 Joinville – SC | 💼 CLT Presencial</p>
+        </div>
+
+        <!-- INFORMAÇÕES PRINCIPAIS -->
+        <div class="destaque">
+            <h3>📋 Informações da Vaga</h3>
+            <p><strong>Horário:</strong> Segunda a sexta, 07h30 às 17h30</p>
+            <p><strong>Regime:</strong> CLT – Presencial</p>
+            <p><strong>Local:</strong> Joinville – Santa Catarina</p>
+        </div>
+
+        <!-- CONTEÚDO PRINCIPAL -->
+        <div class="content">
+            <!-- SOBRE A EMPRESA -->
+            <div class="section">
+                <h2>🏢 Sobre a Empresa</h2>
+                <p>A <strong>Palmeira Implementos Rodoviários Ltda.</strong> é referência na fabricação e manutenção de implementos rodoviários, atendendo clientes em todo o Brasil com soluções inovadoras, qualidade e compromisso. Nossa cultura valoriza segurança, organização e trabalho em equipe para entregar produtos e serviços de excelência.</p>
+            </div>
+
+            <!-- PROPÓSITO DA VAGA -->
+            <div class="section">
+                <h2>🎯 Propósito da Vaga</h2>
+                <p>O Almoxarife atuará como <strong>elo estratégico</strong> entre os setores de compras, produção e logística, garantindo que materiais e insumos estejam disponíveis, organizados e registrados corretamente para que a operação da empresa aconteça sem interrupções.</p>
+            </div>
+
+            <!-- RESPONSABILIDADES -->
+            <div class="section">
+                <h2>📝 Principais Responsabilidades</h2>
+                <ul>
+                    <li>Planejar, organizar e executar as rotinas do almoxarifado, garantindo acuracidade dos estoques</li>
+                    <li>Receber, inspecionar e conferir materiais, peças e insumos com as notas fiscais e pedidos</li>
+                    <li>Realizar lançamentos de entradas, saídas e transferências no sistema ERP/estoque</li>
+                    <li>Controlar níveis de estoque, sinalizando necessidades de reposição e evitando rupturas</li>
+                    <li>Separar materiais para produção, manutenção ou expedição, conforme ordens de serviço</li>
+                    <li>Participar de inventários físicos (parciais e gerais), conferindo divergências</li>
+                    <li>Manter organização, limpeza e segurança do ambiente do almoxarifado</li>
+                    <li>Apoiar processos de compras, logística e auditorias internas</li>
+                    <li>Zelar pelo cumprimento das normas de segurança e uso de EPIs</li>
+                </ul>
+            </div>
+
+            <!-- REQUISITOS -->
+            <div class="section">
+                <h2>✅ Requisitos Obrigatórios</h2>
+                <ul>
+                    <li>Ensino médio completo</li>
+                    <li>Experiência comprovada em almoxarifado ou logística industrial</li>
+                    <li>Domínio básico de informática e sistemas de controle de estoque (ERP)</li>
+                    <li>Organização, proatividade e foco em resultados</li>
+                    <li>Boa comunicação para interação com outros departamentos</li>
+                </ul>
+
+                <h3>⭐ Diferenciais Desejáveis</h3>
+                <ul>
+                    <li>Curso Técnico ou Profissionalizante em Logística, Administração ou áreas correlatas</li>
+                    <li>Vivência no setor metal-mecânico ou implementos rodoviários</li>
+                    <li>Conhecimento em leitura básica de notas fiscais e processos fiscais de entrada</li>
+                    <li>Experiência em inventários rotativos/cíclicos</li>
+                </ul>
+            </div>
+
+            <!-- BENEFÍCIOS -->
+            <div class="section">
+                <h2>🎁 Benefícios</h2>
+                <div class="beneficios-grid">
+                    <div class="beneficio-item">💰 Salário compatível com o mercado</div>
+                    <div class="beneficio-item">🚌 Vale-transporte</div>
+                    <div class="beneficio-item">🍽️ Vale-alimentação/refeição</div>
+                    <div class="beneficio-item">🏥 Plano de saúde e odontológico</div>
+                    <div class="beneficio-item">🛡️ Seguro de vida</div>
+                    <div class="beneficio-item">📚 Programa de treinamento e desenvolvimento</div>
+                </div>
+            </div>
+
+            <!-- O QUE OFERECEMOS -->
+            <div class="section">
+                <h2>🌟 O que Oferecemos</h2>
+                <ul>
+                    <li>Ambiente organizado, seguro e colaborativo</li>
+                    <li>Oportunidade de crescimento profissional dentro da empresa</li>
+                    <li>Participação em projetos de melhoria contínua e inovação logística</li>
+                    <li>Plano de carreira estruturado para área de Logística e Almoxarifado</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- CALL TO ACTION -->
+        <div class="cta-box">
+            <h2>📧 Como se Candidatar</h2>
+            <p>Envie seu currículo com o assunto<br><strong>"Almoxarife Pleno – Almoxarifado"</strong></p>
+            <a href="mailto:rh@palmeiraimplementos.com.br?subject=Almoxarife Pleno – Almoxarifado" class="btn-candidatar">
+                Enviar Currículo por E-mail
+            </a>
+            <div class="info-box" style="margin-top: 20px; background: rgba(255,255,255,0.2); border-color: white;">
+                <p><strong>📅 Prazo:</strong> [Insira a data limite aqui]</p>
+                <p><strong>✉️ E-mail:</strong> rh@palmeiraimplementos.com.br</p>
+            </div>
+        </div>
+
+        <!-- RODAPÉ -->
+        <div class="footer">
+            <p>&copy; 2025 Palmeira Implementos Rodoviários Ltda.</p>
+            <p>Todos os direitos reservados</p>
+        </div>
+    </div>
+</body>
+</html>
